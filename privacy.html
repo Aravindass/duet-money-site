@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duet Money – Privacy policy</title>
+<style>
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #1f1f1f; }
+  h1 { font-size: 28px; }
+  h2 { font-size: 20px; margin-top: 28px; }
+  a { color: #1a73e8; }
+  @media (prefers-color-scheme: dark) { body { background: #121212; color: #ededed; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<h1>Duet Money privacy policy</h1>
+<p>Last updated: 14 December 2026</p>
+
+<p>Duet Money is a private Android app used by one family to track household spending. It has no
+server: the app on the phone does all the work, and the data stays on that phone.</p>
+
+<h2>What the app reads</h2>
+<ul>
+  <li><b>Bank SMS</b> from the bank sender names set in the app (for example HDFC, Kotak, Indian Bank).
+      Personal SMS are not read.</li>
+  <li><b>Payment app notifications</b> (for example PhonePe, Google Pay, bank apps), only when the user
+      turns on Notification access, and only to see the amount and who was paid.</li>
+  <li><b>Gmail</b>, only when the user connects it, with read-only access
+      (<code>https://www.googleapis.com/auth/gmail.readonly</code>). The app searches only for mail from
+      the banks' alert addresses and reads the transaction alert in it (amount, account ending, payee,
+      reference number, date). Other mail is not opened.</li>
+</ul>
+
+<h2>Where the data goes</h2>
+<ul>
+  <li>Transactions are stored on the phone in an encrypted database. Only the alert text needed to show
+      the transaction is kept.</li>
+  <li>Nothing is sent to the developer or to anyone else. The only network connection the app makes is to
+      Google's Gmail service, to read the bank alert emails described above.</li>
+  <li>No advertising, analytics or tracking. Data is not sold, shared or transferred.</li>
+  <li>Android cloud backup of the app's data is turned off.</li>
+</ul>
+
+<h2>Google user data</h2>
+<p>Duet Money's use and transfer of information received from Google APIs to any other app will adhere to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements. Gmail data is used only to show the user their own transactions
+inside the app; it is not used for advertising, not transferred to others, and not read by people.</p>
+
+<h2>Removing access and data</h2>
+<ul>
+  <li>Disconnect Gmail in the app (Settings, Bank alert emails, Disconnect), or at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Turn off SMS or Notification access in Android settings at any time.</li>
+  <li>Uninstalling the app deletes all of its data from the phone.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions: use the developer contact email shown on Google's sign-in screen for Duet Money.</p>
+</body>
+</html>
